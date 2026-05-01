@@ -1,0 +1,107 @@
+/*design*/
+body {
+    font-family: Arial, sans-serif;
+    background: #44aad644;
+    margin: 0;
+    padding: 0;
+}
+
+
+.container {
+    width: 82%;
+    margin: 40px auto;
+    background: #f1eeee;
+    padding: 22px;
+    border-radius: 13px;
+    box-shadow: 0 5px 15px rgba(5, 0, 0, 0.1);
+}
+
+a:hover {
+    background: #5098e1;
+}
+
+input[type="text"] {
+    padding: 5px;
+    width: 220px;
+    border: 1px solid #d7cdcd;
+    border-radius: 10px;
+}
+
+button {
+    padding: 10px 13px;
+    border: none;
+    background: #07bd32;
+    color: rgb(255, 255, 255);
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+h2 {
+    text-align: center;
+    color: #2f2d2d;
+    margin-bottom: 22px;
+}
+
+a {
+    text-decoration: none;
+    color: #ffffff;
+    background: #476d98;
+    padding: 5px 13px;
+    border-radius: 7px;
+    margin-right: 8px;
+    font-size: 15px;
+}
+button:hover {
+    background: #299d42;
+}
+
+table {
+    width: 100%;
+    margin-top: 22px;
+    border-collapse: collapse;
+    background: rgb(218, 214, 214);
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ffffff;
+}
+
+td a {
+    padding: 5px 10px;
+    font-size: 13px;
+}
+
+th {
+    background: #3a0545;
+    color: rgb(249, 244, 244);
+    padding: 10px;
+}
+
+td a[href*="delete"] {
+    background: #ab2835;
+}
+
+td a[href*="delete"]:hover {
+    background: #781720;
+}
+
+
+td a[href*="edit"] {
+    background: #f2b707;
+    color: rgb(16, 14, 14);
+}
+
+td a[href*="edit"]:hover {
+    background: #c59504;
+}
+
+
+td a[href*="marks"] {
+    background: #12a7be;
+}
+
+td a[href*="marks"]:hover {
+    background: #0a5965;
+}
